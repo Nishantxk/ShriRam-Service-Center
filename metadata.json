@@ -1,0 +1,6 @@
+{
+  "name": "ShriRam Services - Petrol Pump Management",
+  "description": "Petrol pump management system for tracking daily machine readings, sales, borrower data, workers, and reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
